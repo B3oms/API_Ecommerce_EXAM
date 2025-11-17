@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+.container {
+    width: 700px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.product, .cart-item {
+    background: #fafafa;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+button {
+    padding: 8px 14px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.order-btn {
+    margin-top: 15px;
+    width: 100%;
+    background: #28a745;
+}
+
+.qty-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.qty-section input {
+    width: 60px;
+    padding: 5px;
+    font-size: 14px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+.save-btn {
+    background-color: #ffc107;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    background-color: #e0a800;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
